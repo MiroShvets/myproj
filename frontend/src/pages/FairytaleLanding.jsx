@@ -212,7 +212,7 @@ const FairytaleLanding = () => {
           "— Я завжди пам'ятатиму тебе. І ти пам'ятай: поки у серці живе любов до землі й праці, Велика Іскра ніколи не згасне."
         ]}
         imagePosition="left"
-        backgroundColor="bg-gradient-to-br from-yellow-50 to-amber-50"
+        backgroundColor="bg-gradient-to-br from-amber-50 to-orange-50"
       />
 
       <StorySection
