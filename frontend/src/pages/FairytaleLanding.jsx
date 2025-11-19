@@ -150,7 +150,7 @@ const FairytaleLanding = () => {
           "— У Країні біда. У нас зараз все відбувається не так: техніка зупинилася, Велетні не працюють, весь урожай під загрозою. Кажуть, що зникла Велика Іскра, що живить усе навколо. Може ти тут не випадково, Мілечко? Може ти нам допоможеш?"
         ]}
         imagePosition="left"
-        backgroundColor="bg-gradient-to-br from-amber-50 to-orange-50"
+        backgroundColor="bg-gradient-to-br from-yellow-50 to-amber-50"
       />
 
       <StorySection
