@@ -44,7 +44,7 @@ const FairytaleLanding = () => {
   };
 
   return (
-    <div className="bg-gradient-to-b from-indigo-50 via-purple-50 to-pink-50 min-h-screen">
+    <div className="bg-gradient-to-b from-amber-50 via-yellow-50 to-orange-50 min-h-screen">
       {/* Music Control */}
       <motion.div
         initial={{ opacity: 0, x: 20 }}
@@ -54,13 +54,13 @@ const FairytaleLanding = () => {
       >
         <Button
           onClick={toggleMusic}
-          className="rounded-full w-14 h-14 bg-white/80 backdrop-blur-md shadow-lg hover:bg-white hover:scale-110 transition-all"
+          className="rounded-full w-14 h-14 bg-white/90 backdrop-blur-md shadow-lg hover:bg-white hover:scale-110 transition-all border-2 border-amber-200"
           variant="ghost"
         >
           {isMusicPlaying ? (
-            <Volume2 className="w-6 h-6 text-purple-600" />
+            <Volume2 className="w-6 h-6 text-amber-600" />
           ) : (
-            <VolumeX className="w-6 h-6 text-gray-600" />
+            <VolumeX className="w-6 h-6 text-amber-500" />
           )}
         </Button>
       </motion.div>
