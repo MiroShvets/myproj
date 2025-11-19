@@ -107,7 +107,7 @@ const FairytaleLanding = () => {
           >
             <Button
               onClick={scrollToContent}
-              className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-8 py-6 text-lg rounded-full shadow-2xl hover:shadow-purple-500/50 transition-all hover:scale-105"
+              className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white px-8 py-6 text-lg rounded-full shadow-2xl hover:shadow-amber-500/50 transition-all hover:scale-105"
             >
               Почати читати
               <ChevronDown className="ml-2 w-5 h-5 animate-bounce" />
