@@ -26,21 +26,21 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: linear-gradient(to bottom, #f3e7ff, #fce7f3);
+  background: linear-gradient(to bottom, #fef3c7, #fde68a);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(to bottom, #a855f7, #ec4899);
+  background: linear-gradient(to bottom, #f59e0b, #d97706);
   border-radius: 6px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(to bottom, #9333ea, #db2777);
+  background: linear-gradient(to bottom, #d97706, #b45309);
 }
 
 /* Selection color */
 ::selection {
-  background: rgba(168, 85, 247, 0.3);
+  background: rgba(245, 158, 11, 0.3);
   color: inherit;
 }
 
