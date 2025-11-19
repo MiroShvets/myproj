@@ -319,7 +319,7 @@ const StorySection = ({ pageNumber, title, text, imagePosition, backgroundColor 
                 initial={{ scale: 0 }}
                 animate={inView ? { scale: 1 } : {}}
                 transition={{ duration: 0.5, delay: 0.3 }}
-                className="inline-block px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full text-sm font-semibold shadow-lg"
+                className="inline-block px-4 py-2 bg-gradient-to-r from-amber-500 to-orange-500 text-white rounded-full text-sm font-semibold shadow-lg"
               >
                 Розділ {pageNumber}
               </motion.span>
