@@ -82,7 +82,7 @@ const FairytaleLanding = () => {
             transition={{ duration: 0.8 }}
           >
             <motion.h1
-              className="text-7xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-purple-600 via-pink-600 to-amber-600 bg-clip-text text-transparent"
+              className="text-7xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-amber-600 via-yellow-500 to-orange-600 bg-clip-text text-transparent"
               animate={{
                 backgroundPosition: ['0% 50%', '100% 50%', '0% 50%'],
               }}
@@ -94,7 +94,7 @@ const FairytaleLanding = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 0.8 }}
-              className="text-2xl md:text-3xl text-gray-700 mb-8 font-light"
+              className="text-2xl md:text-3xl text-amber-900 mb-8 font-light"
             >
               Казка про маленьку дівчинку і велику мрію
             </motion.p>
