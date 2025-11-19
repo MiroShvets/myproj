@@ -303,7 +303,7 @@ const StorySection = ({ pageNumber, title, text, imagePosition, backgroundColor 
                 ease: 'easeInOut',
                 delay: 0.5,
               }}
-              className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-br from-purple-300 to-pink-400 rounded-full opacity-60 blur-xl"
+              className="absolute -bottom-6 -left-6 w-32 h-32 bg-gradient-to-br from-orange-300 to-amber-400 rounded-full opacity-60 blur-xl"
             />
           </motion.div>
 
