@@ -180,7 +180,7 @@ const FairytaleLanding = () => {
           "— Тоді доведеться нам з тобою, — рішуче сказала дівчинка."
         ]}
         imagePosition="left"
-        backgroundColor="bg-gradient-to-br from-blue-50 to-cyan-50"
+        backgroundColor="bg-gradient-to-br from-orange-50 to-amber-50"
       />
 
       <StorySection
