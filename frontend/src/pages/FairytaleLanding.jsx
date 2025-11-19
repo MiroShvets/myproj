@@ -227,7 +227,7 @@ const FairytaleLanding = () => {
           "Виявляється, навіть маленька дівчинка може творити великі дива, а з найменшої насінинки виростає щедрий урожай. Міля знала: казка була справжньою, а Велика Іскра тепер завжди житиме у її серці."
         ]}
         imagePosition="right"
-        backgroundColor="bg-gradient-to-br from-rose-50 to-pink-50"
+        backgroundColor="bg-gradient-to-br from-yellow-50 to-amber-50"
       />
 
       {/* Footer */}
