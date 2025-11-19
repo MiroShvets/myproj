@@ -120,7 +120,7 @@ const FairytaleLanding = () => {
           transition={{ duration: 2, repeat: Infinity }}
           className="absolute bottom-10 left-1/2 transform -translate-x-1/2"
         >
-          <ChevronDown className="w-8 h-8 text-purple-600 opacity-60" />
+          <ChevronDown className="w-8 h-8 text-amber-600 opacity-60" />
         </motion.div>
       </section>
 
