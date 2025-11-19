@@ -164,7 +164,7 @@ const FairytaleLanding = () => {
           "— Я можу! — вигукнула Міля. — Моя мама також працює у Лабораторії..."
         ]}
         imagePosition="right"
-        backgroundColor="bg-gradient-to-br from-green-50 to-emerald-50"
+        backgroundColor="bg-gradient-to-br from-amber-50 to-yellow-50"
       />
 
       <StorySection
