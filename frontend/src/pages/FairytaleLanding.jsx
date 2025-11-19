@@ -195,7 +195,7 @@ const FairytaleLanding = () => {
           "Міля підійшла ближче і взяла у долоні маленький клубочок світла. 'Земля — це найбільша цінність. Хто її любить, той завжди матиме хліб', — згадалися слова тата."
         ]}
         imagePosition="right"
-        backgroundColor="bg-gradient-to-br from-purple-50 to-violet-50"
+        backgroundColor="bg-gradient-to-br from-yellow-50 to-orange-50"
       />
 
       <StorySection
