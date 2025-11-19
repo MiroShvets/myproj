@@ -231,7 +231,7 @@ const FairytaleLanding = () => {
       />
 
       {/* Footer */}
-      <footer className="bg-gradient-to-r from-purple-900 to-indigo-900 text-white py-12">
+      <footer className="bg-gradient-to-r from-amber-900 to-orange-800 text-white py-12">
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -240,10 +240,10 @@ const FairytaleLanding = () => {
             transition={{ duration: 0.6 }}
           >
             <h3 className="text-3xl font-bold mb-4">Кінець казки</h3>
-            <p className="text-xl text-purple-200 mb-8">
+            <p className="text-xl text-amber-100 mb-8">
               Нехай у вашому серці завжди живе Велика Іскра!
             </p>
-            <div className="h-1 w-32 bg-gradient-to-r from-purple-400 to-pink-400 mx-auto rounded-full" />
+            <div className="h-1 w-32 bg-gradient-to-r from-yellow-400 to-amber-400 mx-auto rounded-full" />
           </motion.div>
         </div>
       </footer>
