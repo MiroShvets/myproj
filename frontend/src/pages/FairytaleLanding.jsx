@@ -347,8 +347,8 @@ const StorySection = ({ pageNumber, title, text, imagePosition, backgroundColor 
       </div>
 
       {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-purple-200 to-pink-200 rounded-full opacity-20 blur-3xl -z-10" />
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-br from-blue-200 to-cyan-200 rounded-full opacity-20 blur-3xl -z-10" />
+      <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-yellow-200 to-amber-200 rounded-full opacity-20 blur-3xl -z-10" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-br from-orange-200 to-amber-300 rounded-full opacity-20 blur-3xl -z-10" />
     </section>
   );
 };
