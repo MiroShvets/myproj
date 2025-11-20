@@ -9,6 +9,7 @@ const FairytaleLanding = () => {
   const [audioElement, setAudioElement] = useState(null);
   const { scrollYProgress } = useScroll();
   const opacity = useTransform(scrollYProgress, [0, 0.2], [1, 0]);
+  const heroOpacity = useTransform(scrollYProgress, [0, 0.3], [1, 0.3]);
 
   useEffect(() => {
     // Create audio element with free background music
