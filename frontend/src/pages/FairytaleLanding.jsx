@@ -282,8 +282,8 @@ const FairytaleLanding = () => {
 
 const StorySection = ({ pageNumber, title, text, imagePosition, backgroundColor = 'bg-white' }) => {
   const [ref, inView] = useInView({
-    threshold: 0.2,
-    triggerOnce: true,
+    threshold: 0.1,
+    triggerOnce: false,
   });
 
   const isImageLeft = imagePosition === 'left';
@@ -291,13 +291,13 @@ const StorySection = ({ pageNumber, title, text, imagePosition, backgroundColor 
   return (
     <section ref={ref} className={`${backgroundColor} py-20 px-4 relative overflow-hidden`}>
       <div className="max-w-6xl mx-auto">
-        <div className={`grid md:grid-cols-2 gap-12 items-center ${isImageLeft ? 'md:grid-flow-dense' : ''}`}>
-          {/* Image */}
+        <div className={`grid md:grid-cols-2 gap-12 items-start ${isImageLeft ? 'md:grid-flow-dense' : ''}`}>
+          {/* Image - Sticky on desktop */}
           <motion.div
-            initial={{ opacity: 0, x: isImageLeft ? -50 : 50 }}
-            animate={inView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className={`${isImageLeft ? 'md:col-start-1' : 'md:col-start-2'} relative`}
+            initial={{ opacity: 0, y: 30 }}
+            animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className={`${isImageLeft ? 'md:col-start-1' : 'md:col-start-2'} relative md:sticky md:top-24`}
           >
             <div className="relative rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition-transform duration-500">
               <img
