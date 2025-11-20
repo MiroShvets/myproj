@@ -46,6 +46,26 @@ const FairytaleLanding = () => {
 
   return (
     <div className="bg-gradient-to-b from-amber-50 via-yellow-50 to-orange-50 min-h-screen">
+      {/* Company Info Header */}
+      <section className="bg-gradient-to-r from-purple-900 via-indigo-800 to-purple-800 text-white py-8 px-4">
+        <div className="max-w-6xl mx-auto flex items-center justify-between flex-wrap gap-6">
+          <div className="flex items-center gap-6">
+            <img 
+              src="https://cfg.com.ua/content/announces/ukrlogo_s1_t35_i58.svg" 
+              alt="CFG Logo" 
+              className="h-16 w-auto"
+            />
+            <div className="border-l-2 border-purple-400 pl-6">
+              <h2 className="text-2xl font-bold mb-2">Казка про Велику Іскру</h2>
+              <p className="text-purple-200 text-sm max-w-2xl">
+                Проєкт створено компанією <a href="https://cfg.com.ua/" target="_blank" rel="noopener noreferrer" className="underline hover:text-white transition-colors">Continental Farmers Group</a> — 
+                одним із найбільших сільськогосподарських холдингів України, який обробляє понад 195 000 га в 5 областях Західної України.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Music Control */}
       <motion.div
         initial={{ opacity: 0, x: 20 }}
