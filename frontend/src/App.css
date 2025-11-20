@@ -67,3 +67,17 @@ img {
     transform: scale(1);
   }
 }
+
+/* Hide branding badge */
+[class*="Made with"] {
+  display: none !important;
+}
+
+div[style*="Made with"] {
+  display: none !important;
+}
+
+/* Hide any fixed bottom-right branding elements */
+div[style*="position: fixed"][style*="bottom"][style*="right"] {
+  display: none !important;
+}
