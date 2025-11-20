@@ -1,0 +1,16 @@
+/* Hide Emergent branding badge */
+div[style*="position"][style*="fixed"][style*="bottom"],
+div[style*="position"][style*="fixed"][style*="right"],
+a[href*="emergent"],
+div:has(> a[href*="emergent"]) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Hide by text content */
+div:has(> :is(span, p, a):contains("Made with")),
+div:has(> :is(span, p, a):contains("Emergent")) {
+  display: none !important;
+}
