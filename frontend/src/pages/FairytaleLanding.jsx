@@ -111,11 +111,10 @@ const FairytaleLanding = () => {
             transition={{ duration: 0.8 }}
           >
             <motion.h1
-              className="text-7xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-amber-600 via-yellow-500 to-orange-600 bg-clip-text text-transparent"
-              animate={{
-                backgroundPosition: ['0% 50%', '100% 50%', '0% 50%'],
+              className="text-7xl md:text-8xl font-bold mb-6 text-white drop-shadow-2xl"
+              style={{
+                textShadow: '0 4px 20px rgba(0,0,0,0.5), 0 0 40px rgba(251,191,36,0.3)'
               }}
-              transition={{ duration: 5, repeat: Infinity, ease: 'linear' }}
             >
               Велика Іскра
             </motion.h1>
@@ -123,7 +122,10 @@ const FairytaleLanding = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.3, duration: 0.8 }}
-              className="text-2xl md:text-3xl text-amber-900 mb-8 font-light"
+              className="text-2xl md:text-3xl text-amber-50 mb-8 font-light drop-shadow-lg"
+              style={{
+                textShadow: '0 2px 10px rgba(0,0,0,0.7)'
+              }}
             >
               Казка про маленьку дівчинку і велику мрію
             </motion.p>
