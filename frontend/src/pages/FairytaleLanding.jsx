@@ -338,33 +338,38 @@ const StorySection = ({ pageNumber, title, text, imagePosition, backgroundColor 
 
           {/* Text Content */}
           <motion.div
-            initial={{ opacity: 0, x: isImageLeft ? 50 : -50 }}
-            animate={inView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.4 }}
+            initial={{ opacity: 0, y: 30 }}
+            animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
             className={`${isImageLeft ? 'md:col-start-2' : 'md:col-start-1'} space-y-6`}
           >
             <div className="inline-block">
               <motion.span
-                initial={{ scale: 0 }}
-                animate={inView ? { scale: 1 } : {}}
-                transition={{ duration: 0.5, delay: 0.3 }}
+                initial={{ scale: 0, opacity: 0 }}
+                animate={inView ? { scale: 1, opacity: 1 } : { scale: 0, opacity: 0 }}
+                transition={{ duration: 0.4, delay: 0.3 }}
                 className="inline-block px-4 py-2 bg-gradient-to-r from-amber-500 to-orange-500 text-white rounded-full text-sm font-semibold shadow-lg"
               >
                 Розділ {pageNumber}
               </motion.span>
             </div>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-gray-800 leading-tight">
+            <motion.h2 
+              initial={{ opacity: 0, y: 20 }}
+              animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+              className="text-4xl md:text-5xl font-bold text-gray-800 leading-tight"
+            >
               {title}
-            </h2>
+            </motion.h2>
 
             <div className="space-y-4">
               {text.map((paragraph, index) => (
                 <motion.p
                   key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={inView ? { opacity: 1, y: 0 } : {}}
-                  transition={{ duration: 0.6, delay: 0.5 + index * 0.1 }}
+                  initial={{ opacity: 0, y: 15 }}
+                  animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 15 }}
+                  transition={{ duration: 0.5, delay: 0.5 + index * 0.08 }}
                   className="text-lg text-gray-700 leading-relaxed"
                 >
                   {paragraph}
