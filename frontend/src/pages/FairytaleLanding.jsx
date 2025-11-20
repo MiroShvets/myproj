@@ -71,7 +71,7 @@ const FairytaleLanding = () => {
         initial={{ opacity: 0, x: 20 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 1 }}
-        className="fixed top-6 right-6 z-50"
+        className="fixed top-24 md:top-6 right-6 z-50"
       >
         <Button
           onClick={toggleMusic}
